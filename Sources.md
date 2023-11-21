@@ -14,3 +14,6 @@
 * https://github.com/halkeye
 * https://github.com/maros
 * https://github.com/cxreg
+* https://github.com/PGMacDesign
+* https://github.com/Tamarou
+* https://github.com/PerlGameDev
