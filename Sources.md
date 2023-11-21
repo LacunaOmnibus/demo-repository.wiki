@@ -13,3 +13,4 @@
 * https://github.com/daotoad
 * https://github.com/halkeye
 * https://github.com/maros
+* https://github.com/cxreg
