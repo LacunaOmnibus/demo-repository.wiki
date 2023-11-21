@@ -17,3 +17,9 @@
 * https://github.com/PGMacDesign
 * https://github.com/Tamarou
 * https://github.com/PerlGameDev
+* https://github.com/brycebaril
+* https://github.com/Spirithawke
+* https://github.com/b2gills
+
+# Other
+* https://github.com/PurpleStarsOfAvalon/StarMap
