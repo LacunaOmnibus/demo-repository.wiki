@@ -10,3 +10,5 @@
 * https://github.com/lacunaphp
 * https://github.com/icydee
 * https://github.com/popiel
+* https://github.com/daotoad
+* https://github.com/halkeye
