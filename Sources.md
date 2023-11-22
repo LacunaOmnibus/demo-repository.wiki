@@ -20,6 +20,7 @@
 * https://github.com/brycebaril
 * https://github.com/Spirithawke
 * https://github.com/b2gills
+* https://github.com/ubu
 
 # Other
 * https://github.com/PurpleStarsOfAvalon/StarMap
