@@ -28,6 +28,9 @@
 * https://github.com/communityus-branch
 * https://github.com/aaron-baugher
 
+# Snaps
+* https://github.com/lemming552?tab=repositories
+
 # Gitlab
 * https://gitlab.com/aaron-baugher
 
