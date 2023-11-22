@@ -23,6 +23,11 @@
 * https://github.com/ubu
 * https://github.com/miketwo
 * https://github.com/spq-easy
+* https://github.com/eveith
+* https://github.com/aaron-baugher
+
+# Gitlab
+* https://gitlab.com/aaron-baugher
 
 # Other
 * https://github.com/PurpleStarsOfAvalon/StarMap
