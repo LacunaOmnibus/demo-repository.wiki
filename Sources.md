@@ -24,6 +24,7 @@
 * https://github.com/miketwo
 * https://github.com/spq-easy
 * https://github.com/eveith
+* https://github.com/communityus-llc
 * https://github.com/communityus-branch
 * https://github.com/aaron-baugher
 
