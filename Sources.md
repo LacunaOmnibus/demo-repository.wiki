@@ -22,6 +22,7 @@
 * https://github.com/b2gills
 * https://github.com/ubu
 * https://github.com/miketwo
+* https://github.com/spq-easy
 
 # Other
 * https://github.com/PurpleStarsOfAvalon/StarMap
