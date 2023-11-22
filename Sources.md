@@ -31,6 +31,9 @@
 
 # Snaps
 * https://github.com/lemming552?tab=repositories
+* https://github.com/Spirithawke?tab=repositories
+* sfd
+* https://github.com/bp-tags?q=lacuna&type=all&language=&sort=
 
 # Gitlab
 * https://gitlab.com/aaron-baugher
