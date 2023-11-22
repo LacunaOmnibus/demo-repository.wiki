@@ -9,6 +9,7 @@
 * https://github.com/tsee
 * https://github.com/lacunaphp
 * https://github.com/icydee
+* https://github.com/GrayElf
 * https://github.com/popiel
 * https://github.com/daotoad
 * https://github.com/halkeye
